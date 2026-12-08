@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project · Brad Walmer</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="viewer">
+  <div class="viewer-bar">
+    <a class="brand" href="index.html">← Portfolio</a>
+    <div class="title" id="title">Project</div>
+    <label for="mode" style="font-size:14px;color:#9aa6b6">Version</label>
+    <select id="mode" aria-label="Choose which version to view">
+      <option value="live">Live site (GitHub Pages)</option>
+      <option value="local">Copy included in this folder</option>
+    </select>
+    <a class="vlink" id="newtab" href="#" target="_blank" rel="noopener">Open in new tab ↗</a>
+    <a class="vlink" id="code" href="#" target="_blank" rel="noopener">View code</a>
+  </div>
+  <iframe class="viewer-frame" id="frame" title="Project preview"
+          allow="fullscreen; autoplay; clipboard-write; accelerometer; gyroscope; xr-spatial-tracking"
+          allowfullscreen></iframe>
+
+  <script>
+    var PROJECTS = {
+      "philadelphia-tour": { name: "Historic Philadelphia Tour", hint: "3D globe tour",
+        live: "https://bradwalmer.github.io/Jenkins/", repo: "https://github.com/bradwalmer/Jenkins" },
+      "golden-wolf-run": { name: "Golden Wolf Run", hint: "Click inside the game to use the keyboard",
+        live: "https://bradwalmer.github.io/AI-101-Game-Project/", repo: "https://github.com/bradwalmer/AI-101-Game-Project" },
+      "explore-alvernia": { name: "Explore Alvernia", hint: "Campus resource studio",
+        live: "https://bradwalmer.github.io/Alvernia-Redesign/", repo: "https://github.com/bradwalmer/Alvernia-Redesign" },
+      "tax-finder": { name: "Overlooked Tax Finder", hint: "Guided questionnaire",
+        live: "https://bradwalmer.github.io/Tax-Finder/", repo: "https://github.com/bradwalmer/Tax-Finder" }
+    };
+    var params = new URLSearchParams(location.search);
+    var slug = params.get("p");
+    var p = PROJECTS[slug];
+    if (!p) { location.replace("index.html#projects"); }
+    else {
+      var frame = document.getElementById("frame");
+      var mode = document.getElementById("mode");
+      var newtab = document.getElementById("newtab");
+      document.title = p.name + " · Brad Walmer";
+      document.getElementById("title").innerHTML = "";
+      document.getElementById("title").append(p.name);
+      var small = document.createElement("small"); small.textContent = p.hint;
+      document.getElementById("title").append(small);
+      document.getElementById("code").href = p.repo;
+
+      function show(m) {
+        var url = m === "local" ? "projects/" + slug + "/index.html" : p.live;
+        frame.src = url; newtab.href = url; mode.value = m;
+        try { history.replaceState(null, "", "?p=" + slug + "&v=" + m); } catch (e) {}
+      }
+      mode.addEventListener("change", function () { show(mode.value); });
+      show(params.get("v") || (navigator.onLine === false ? "local" : "live"));
+      frame.addEventListener("load", function () { try { frame.focus(); } catch (e) {} });
+    }
+  </script>
+</body>
+</html>

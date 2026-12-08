@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brad Walmer · AI 101 Portfolio</title>
+  <meta name="description" content="Four web projects built in AI 101: a virtual history tour, a browser game, a campus resource studio and a tax-provision finder.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top">Brad Walmer<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#approach">Approach</a>
+      <a href="https://github.com/bradwalmer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">AI 101 · Project Portfolio</p>
+      <h1>Building for the web with AI.</h1>
+      <p class="lede">Four working web projects from AI 101: an interactive history tour, a browser game, a campus resource studio and a tax-provision finder. I planned each one, built it with AI coding assistants, tested it and published it on GitHub Pages.</p>
+      <a class="btn btn-primary" href="#projects">View the projects ↓</a>
+      <div class="stats">
+        <div class="stat"><b>4</b><span>Published projects</span></div>
+        <div class="stat"><b>HTML · CSS · JS</b><span>No build step, no server</span></div>
+        <div class="stat"><b>GitHub Pages</b><span>Live and open source</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Every project runs in the browser. Open the live site, or the full copy included in this folder.</p>
+      </div>
+
+      <!-- 1 -->
+      <article class="project">
+        <a class="shot" href="viewer.html?p=philadelphia-tour"><img src="assets/shots/philadelphia-tour.jpg" alt="Historic Philadelphia Tour home page"></a>
+        <div>
+          <div class="num">01</div>
+          <h3>Historic Philadelphia Tour</h3>
+          <p class="summary">A data-driven virtual tour of seven Philadelphia landmarks on a 3D CesiumJS globe. Pick a stop and the camera flies to it, with the history and sources behind each place.</p>
+          <ul class="features">
+            <li>Seven stops, including Independence Hall, the Liberty Bell Center and Elfreth's Alley</li>
+            <li>Camera fly-to with Previous / Next stop controls</li>
+            <li>Stops come from a single data file, and incomplete records are flagged instead of guessed</li>
+            <li>An automated test page checks both the tour rules and the data</li>
+          </ul>
+          <div class="tags"><span class="tag">CesiumJS</span><span class="tag">3D globe</span><span class="tag">Data-driven</span><span class="tag">Automated tests</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="viewer.html?p=philadelphia-tour">Open project</a>
+            <a class="btn btn-ghost" href="https://bradwalmer.github.io/Jenkins/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-quiet" href="https://github.com/bradwalmer/Jenkins" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="project">
+        <a class="shot" href="viewer.html?p=golden-wolf-run"><img src="assets/shots/golden-wolf-run.jpg" alt="Golden Wolf Run title screen"></a>
+        <div>
+          <div class="num">02</div>
+          <h3>Golden Wolf Run</h3>
+          <p class="summary">A cozy endless-runner game starring an original golden wolf, inspired by Alvernia's mascot. All the art, music and sound effects are generated in code.</p>
+          <ul class="features">
+            <li>Five campus stages with obstacles, power-ups and a Super Wolf mode</li>
+            <li>Ride and Expert quizzes, plus a Daily Challenge with day streaks</li>
+            <li>Missions and 20 unlockable scarves in five tiers</li>
+            <li>Keyboard and swipe controls; progress saves in the browser</li>
+          </ul>
+          <div class="tags"><span class="tag">HTML5 Canvas</span><span class="tag">Web Audio API</span><span class="tag">Game design</span><span class="tag">Local storage</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="viewer.html?p=golden-wolf-run">Play</a>
+            <a class="btn btn-ghost" href="https://bradwalmer.github.io/AI-101-Game-Project/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-quiet" href="https://github.com/bradwalmer/AI-101-Game-Project" target="_blank" rel="noopener">Code</a>
+          </div>
+          <p class="note">Fan project, not affiliated with or endorsed by Alvernia University.</p>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="project">
+        <a class="shot" href="viewer.html?p=explore-alvernia"><img src="assets/shots/explore-alvernia.jpg" alt="Explore Alvernia campus resource studio home page"></a>
+        <div>
+          <div class="num">03</div>
+          <h3>Explore Alvernia · Campus Resource Studio</h3>
+          <p class="summary">A student redesign concept for exploring Alvernia's three locations, adding useful campus resources and imagining a new AI Learning Center in 3D.</p>
+          <ul class="features">
+            <li>Interactive 2D and 3D campus map built on CesiumJS</li>
+            <li>A resource editor with sources, plus export and import</li>
+            <li>An AI Center design studio that places a 3D model on the map</li>
+            <li>A campus video carousel and a student logins hub</li>
+          </ul>
+          <div class="tags"><span class="tag">CesiumJS</span><span class="tag">3D models (.glb)</span><span class="tag">UX redesign</span><span class="tag">Responsive design</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="viewer.html?p=explore-alvernia">Open project</a>
+            <a class="btn btn-ghost" href="https://bradwalmer.github.io/Alvernia-Redesign/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-quiet" href="https://github.com/bradwalmer/Alvernia-Redesign" target="_blank" rel="noopener">Code</a>
+          </div>
+          <p class="note">Classroom prototype, not the official Alvernia University website.</p>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="project">
+        <a class="shot" href="viewer.html?p=tax-finder"><img src="assets/shots/tax-finder.jpg" alt="Overlooked Tax Finder home page"></a>
+        <div>
+          <div class="num">04</div>
+          <h3>Overlooked Tax Finder</h3>
+          <p class="summary">A guided questionnaire that points everyday filers to deductions and credits they might miss. Each result explains why it matched and links to IRS.gov and the US Code.</p>
+          <ul class="features">
+            <li>A six-step questionnaire that asks for ranges, not exact amounts</li>
+            <li>A transparent rule engine that sorts results into "Strong match" and "Worth checking"</li>
+            <li>A library of all 13 provisions, plus a methodology page</li>
+            <li>Private by design: answers stay in the browser tab</li>
+          </ul>
+          <div class="tags"><span class="tag">Rule-based matching</span><span class="tag">Multi-page site</span><span class="tag">Privacy</span><span class="tag">Unit tests</span></div>
+          <div class="actions">
+            <a class="btn btn-primary" href="viewer.html?p=tax-finder">Open project</a>
+            <a class="btn btn-ghost" href="https://bradwalmer.github.io/Tax-Finder/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn btn-quiet" href="https://github.com/bradwalmer/Tax-Finder" target="_blank" rel="noopener">Code</a>
+          </div>
+          <p class="note">Educational tool, not tax advice.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="approach" class="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Approach</h2>
+        <p>The same workflow runs through every project in this portfolio.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h4>Plan, then prompt</h4>
+          <p>Each project starts with a defined audience, purpose and scope. AI assistants then help generate code, and I review, edit and decide what stays.</p>
+        </div>
+        <div class="about-card">
+          <h4>Test and verify</h4>
+          <p>Rules and data get checked with test pages and scripts. Facts link back to their sources, and anything unverified is labeled that way.</p>
+        </div>
+        <div class="about-card">
+          <h4>Ship it publicly</h4>
+          <p>Plain HTML, CSS and JavaScript, version-controlled on GitHub and published with GitHub Pages, so anyone can open the projects in a browser.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Brad Walmer · AI 101</span>
+    <a href="https://github.com/bradwalmer" target="_blank" rel="noopener">github.com/bradwalmer</a>
+  </div>
+</footer>
+
+</body>
+</html>

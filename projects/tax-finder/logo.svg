@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Piggy bank logo">
+<circle cx="60" cy="60" r="58" fill="#fff3c4"/>
+<ellipse cx="58" cy="14" rx="14" ry="14" fill="#ffc83d" stroke="#d99a00" stroke-width="3"/>
+<text x="58" y="20" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#9a6700">$</text>
+<path d="M36 52 L30 36 L48 44 Z" fill="#f06595" stroke="#c2255c" stroke-width="3" stroke-linejoin="round"/>
+<rect x="38" y="84" width="14" height="20" rx="6" fill="#e64980" stroke="#c2255c" stroke-width="3"/>
+<rect x="76" y="84" width="14" height="20" rx="6" fill="#e64980" stroke="#c2255c" stroke-width="3"/>
+<ellipse cx="62" cy="76" rx="40" ry="28" fill="#faa2c1" stroke="#c2255c" stroke-width="3"/>
+<path d="M22 70 Q10 62 14 52" fill="none" stroke="#c2255c" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="100" cy="72" rx="12" ry="10" fill="#f783ac" stroke="#c2255c" stroke-width="3"/>
+<circle cx="96" cy="72" r="2.2" fill="#862e57"/><circle cx="104" cy="72" r="2.2" fill="#862e57"/>
+<circle cx="86" cy="62" r="3.5" fill="#212529"/>
+<rect x="46" y="49" width="26" height="6" rx="3" fill="#862e57"/>
+</svg>
